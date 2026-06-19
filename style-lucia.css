@@ -1,0 +1,467 @@
+/* ---- Estilos Globales & Reset ---- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #eae6df; /* Tono beige/papel premium de tu Canva */
+    color: #1e1e1e;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Enlaces de proyectos sin subrayados raros */
+.enlace-celular, .tarjeta-resultado {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+/* ---- Navegación Minimalista ---- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2.5rem 6rem;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .logo {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #1e1e1e;
+    margin-left: 3rem;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-weight: 400;
+    transition: opacity 0.3s;
+}
+
+.navbar nav a:hover {
+    opacity: 0.5;
+}
+
+/* ---- Portada Rediseñada (Solo Texto Totalmente Centrado) ---- */
+.hero-presentacion {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 4rem;
+    border-bottom: 1px solid #d4cebfa4;
+}
+
+.contenedor-portada-solo-texto {
+    text-align: center;
+    max-width: 900px;
+}
+
+.titulo-portfolio {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 5.5rem;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -1px;
+    color: #1e1e1e;
+    margin-bottom: 1.5rem;
+}
+
+.titulo-portfolio .light-text {
+    font-weight: 300;
+    font-style: italic;
+    font-size: 4.8rem;
+}
+
+.nombre-subtitulo {
+    font-family: 'Bodoni Moda', serif;
+    font-style: italic;
+    font-size: 2.5rem;
+    color: #3a3a3a;
+}
+
+/* ---- Subtítulos Estilo Editorial ---- */
+.sub-editorial {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #6b6353;
+    display: block;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+/* ---- Sección: About Me (Foto en el arco a la derecha) ---- */
+.about-editorial {
+    padding: 10rem 6rem;
+    background-color: #f2eee7;
+    border-bottom: 1px solid #d4cebfa4;
+}
+
+.contenedor-about {
+    display: flex;
+    max-width: 1150px;
+    margin: 0 auto;
+    align-items: center;
+    gap: 6rem;
+}
+
+.about-texto-editorial {
+    flex: 1.4;
+}
+
+.about-texto-editorial h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 400;
+}
+
+.about-texto-editorial .resaltado {
+    font-size: 1.4rem;
+    color: #1e1e1e;
+    font-family: 'Bodoni Moda', serif;
+    font-style: italic;
+    margin-bottom: 1.5rem;
+    line-height: 1.4;
+}
+
+.about-texto-editorial p {
+    color: #4a4a4a;
+    font-size: 1.05rem;
+}
+
+.about-foto-secundaria {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+/* Estilo del Arco arqueado para tu foto real */
+.marco-arco-about {
+    width: 330px;
+    aspect-ratio: 3 / 4;
+    border-radius: 180px 180px 0 0;
+    border: 1px solid #1e1e1e;
+    padding: 9px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.marco-arco-about img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 170px 170px 0 0;
+}
+
+/* ---- Títulos Centrados ---- */
+.centro-titulo {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 5rem auto;
+}
+
+.centro-titulo h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 3.5rem;
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+}
+
+.centro-titulo .bajada {
+    color: #565662;
+    font-size: 1.1rem;
+}
+
+/* ---- Sección: Example Feeds con Formas de Celular ---- */
+.feeds-section {
+    padding: 10rem 6rem;
+    border-bottom: 1px solid #d4cebfa4;
+}
+
+.grid-feeds {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 6rem;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.tarjeta-feed {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    max-width: 360px;
+}
+
+.celular-mockup {
+    width: 100%;
+    aspect-ratio: 9 / 18.5;
+    background-color: #1a1a1a;
+    border-radius: 40px;
+    padding: 11px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+}
+
+.pantalla-celular {
+    width: 100%;
+    height: 100%;
+    background-color: #f5f2eb;
+    border-radius: 30px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contenido-pantalla {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.tarjeta-feed:hover .celular-mockup {
+    transform: translateY(-8px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.14);
+}
+
+.info-feed {
+    padding-top: 2rem;
+    text-align: center;
+}
+
+.info-feed h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+}
+
+.info-feed p {
+    color: #565662;
+    font-size: 0.95rem;
+}
+
+/* ---- Sección de Herramientas (Skills) ---- */
+.skills-section {
+    background-color: #ebe7e0;
+    padding: 10rem 6rem;
+    border-bottom: 1px solid #d4cebfa4;
+}
+
+.contenedor-skills {
+    display: flex;
+    max-width: 1100px;
+    margin: 0 auto;
+    gap: 6rem;
+}
+
+.col-skills-titulo {
+    flex: 1;
+}
+
+.col-skills-titulo h2 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    font-weight: 400;
+}
+
+.col-skills-titulo p {
+    color: #565662;
+    font-size: 1.1rem;
+    max-width: 320px;
+}
+
+.col-skills-lista {
+    flex: 1.5;
+    display: flex;
+    gap: 4rem;
+}
+
+.grupo-skills {
+    flex: 1;
+}
+
+.grupo-skills h3 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    border-bottom: 1px solid #1e1e1e;
+    padding-bottom: 0.5rem;
+    color: #1e1e1e;
+}
+
+.grupo-skills ul {
+    list-style: none;
+}
+
+.grupo-skills ul li {
+    font-size: 1.1rem;
+    margin-bottom: 1.2rem;
+    color: #2c2c2c;
+    display: flex;
+    align-items: center;
+}
+
+.icono-adobe {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 26px;
+    height: 26px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #fff;
+    margin-right: 1rem;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+.icono-adobe.ai { background-color: #ff9a00; color: #331e00; }
+.icono-adobe.ps { background-color: #31a8ff; color: #002233; }
+.icono-adobe.id { background-color: #ff3366; color: #33000b; }
+.icono-adobe.pr { background-color: #ea77ff; color: #2e0033; }
+
+.bullet-estetico {
+    width: 6px;
+    height: 6px;
+    background-color: #1e1e1e;
+    border-radius: 50%;
+    margin-right: 1.2rem;
+    margin-left: 0.5rem;
+    display: inline-block;
+}
+
+/* ---- Sección: Results / Métricas / PDFs ---- */
+.results-section {
+    padding: 10rem 6rem;
+    background-color: #f2eee7;
+    border-bottom: 1px solid #d4cebfa4;
+}
+
+.grid-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
+    gap: 3rem;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.tarjeta-resultado {
+    display: flex;
+    gap: 2rem;
+    padding: 2.5rem;
+    background-color: #eae6df;
+    border-radius: 4px;
+    border-left: 3px solid #1e1e1e;
+    transition: background-color 0.3s;
+}
+
+.tarjeta-resultado:hover {
+    background-color: #e2ded7;
+}
+
+.caja-numero {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #6b6353;
+}
+
+.contenido-resultado h3 {
+    font-family: 'Bodoni Moda', serif;
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.contenido-resultado p {
+    color: #4a4a4a;
+    font-size: 0.95rem;
+}
+
+/* ---- Footer Con Capas Limpias ---- */
+footer {
+    padding: 10rem 6rem 6rem 6rem;
+    text-align: center;
+    position: relative; 
+    z-index: 999;       
+}
+
+.email-link {
+    font-size: 2.5rem;
+    color: #1e1e1e;
+    font-weight: 600;
+    text-decoration: underline;
+    font-family: 'Bodoni Moda', serif;
+    font-style: italic;
+    transition: opacity 0.3s;
+    position: relative; 
+    z-index: 1000;      
+}
+
+.email-link:hover {
+    opacity: 0.6;
+}
+
+.redes-finales {
+    margin-top: 5rem;
+    font-size: 0.9rem;
+    letter-spacing: 1.5px;
+    color: #565662;
+}
+
+.redes-finales a {
+    color: #1e1e1e;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ---- Responsivo para Celulares ---- */
+@media (max-width: 960px) {
+    .navbar { padding: 2rem; }
+    .navbar nav a { margin-left: 1.5rem; font-size: 0.8rem; }
+    .hero-presentacion { padding: 8rem 2rem 4rem 2rem; }
+    .titulo-portfolio { font-size: 3.5rem; }
+    .titulo-portfolio .light-text { font-size: 3rem; }
+    .nombre-subtitulo { font-size: 1.8rem; }
+    
+    .about-editorial, .feeds-section, .skills-section, .results-section, footer { padding: 5rem 2rem; }
+    .contenedor-about { flex-direction: column; gap: 3rem; text-align: center; }
+    .about-texto-editorial h2 { font-size: 2.8rem; }
+    .marco-arco-about { width: 260px; }
+    .centro-titulo h2 { font-size: 2.8rem; }
+    .grid-feeds { flex-direction: column; align-items: center; gap: 5rem; }
+    .tarjeta-feed { width: 290px; }
+    .contenedor-skills { flex-direction: column; gap: 3rem; }
+    .col-skills-lista { flex-direction: column; gap: 3rem; }
+    footer h2 { font-size: 2.5rem; }
+    .email-link { font-size: 1.8rem; }
+}
